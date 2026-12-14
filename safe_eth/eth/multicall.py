@@ -363,6 +363,7 @@ class Multicall(ContractBase):
         EthereumNetwork.COTI_MAINNET: "0xcA11bde05977b3631167028862bE2a173976CA11",
         EthereumNetwork.GRAVITY_LONGEVITY_TESTNET: "0xcA11bde05977b3631167028862bE2a173976CA11",
         EthereumNetwork.ELYSIUM: "0xcA11bde05977b3631167028862bE2a173976CA11",
+        EthereumNetwork.RITUAL_MAINNET: "0x2055A30B00555e7cAd48b1756eac4f917781489b",
     }
 
     def __init__(
